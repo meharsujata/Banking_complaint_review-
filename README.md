@@ -11,6 +11,11 @@ The Complaints Operations Manager needs to identify which fee and interest issue
 The April–June 2026 CFPB extract contains 43,897 complaints, including 23,619 credit card complaints and 20,278 checking or savings account complaints. Of the 2,356 credit card complaints categorized as Fees or interest, 56 (2.38%) were marked untimely.
 
 [CFPB Consumer Complaint Database](https://www.consumerfinance.gov/data-research/consumer-complaints/)
+## Excel Analysis
+
+The workbook includes the complaint data, findings tables, and a chart comparing untimely response rates. Credit card fees and interest complaints had a **2.38%** untimely response rate, compared with **1.92%** for all credit card complaints.
+
+[Download the Excel workbook](Banking_Fees_Interest_Analysis.xlsx)
 
 ## BA Artifacts
 
