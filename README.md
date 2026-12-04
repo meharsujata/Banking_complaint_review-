@@ -22,7 +22,7 @@ The workbook includes the complaint data, findings tables, and a chart comparing
 
 The dashboard reviews complaints received from April through June 2026. Use the Month, Product, and Issue filters to explore complaint trends, company response categories, and untimely response rates.
 
-[Open the Power BI report file](./complaint.pbix)
+[Open the Power BI report file](./complaints.pbix)
 
 
 ![Complaint Review Desk dashboard](./complaints_%20dashboard.png)
