@@ -24,7 +24,7 @@ The dashboard reviews complaints received from April through June 2026. Use the 
 
 [Open the Power BI report file](./Complaint_Review_Desk_Q2_2026.pbix)
 
-![Complaint Review Desk Power BI dashboard](./.png)
+![Complaint Review Desk dashboard](./complaints_%20dashboard.png)
 
 ### Q2 dashboard findings
 
