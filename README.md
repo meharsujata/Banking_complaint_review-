@@ -17,6 +17,21 @@ The workbook includes the complaint data, findings tables, and a chart comparing
 
 [Download the Excel workbook](Banking_Fees_Interest_Analysis.xlsx)
 
+
+## Power BI Dashboard — Complaint Review Desk
+
+The dashboard reviews complaints received from April through June 2026. Use the Month, Product, and Issue filters to explore complaint trends, company response categories, and untimely response rates.
+
+[Open the Power BI report file](./Complaint_Review_Desk_Q2_2026.pbix)
+
+![Complaint Review Desk Power BI dashboard](./.png)
+
+### Q2 dashboard findings
+
+- The dashboard view shows **43,700 complaints**, including **43,098 timely responses** for a **98.62% timely response rate**.
+- **“Problem with fees”** was the highest-volume recurring credit card fee sub-issue, with **1,454 complaints**. A sub-issue qualified as recurring if it appeared in April, May, and June.
+- The untimely response rate was **1.91% for credit cards** and **0.75% for checking or savings accounts**. That makes credit card complaint handling a starting point for reviewing response delays
+
 ## BA Artifacts
 
 - [Business Problem and Stakeholder Brief](ba-artifacts/01-business-problem-and-stakeholders.md)
